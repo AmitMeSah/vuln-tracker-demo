@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T16:56:04Z",
- "kev_version": "2026.11.27",
+ "generated_at": "2026-12-01T23:53:35Z",
+ "kev_version": "2026.11.30",
  "advisories": [
   {
    "advisory_id": "CVE-2026-7473",
@@ -13,7 +13,7 @@
    "ransomware": false,
    "published": "2026-06-09",
    "cvss": 5.8,
-   "epss": 0.00649,
+   "epss": 0.01108,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -69,7 +69,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-3519",
@@ -82,7 +82,7 @@
    "ransomware": true,
    "published": "2023-07-19",
    "cvss": 9.8,
-   "epss": 0.84638,
+   "epss": 0.99749,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -103,7 +103,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-4966",
@@ -144,7 +144,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-6549",
@@ -157,7 +157,7 @@
    "ransomware": false,
    "published": "2024-01-17",
    "cvss": 8.2,
-   "epss": 0.12392,
+   "epss": 0.57633,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -185,7 +185,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-6548",
@@ -198,7 +198,7 @@
    "ransomware": false,
    "published": "2024-01-17",
    "cvss": 5.5,
-   "epss": 0.02417,
+   "epss": 0.03191,
    "condition_feature": "admin_portal_exposed",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -226,7 +226,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-6543",
@@ -239,7 +239,7 @@
    "ransomware": false,
    "published": "2025-06-30",
    "cvss": 9.2,
-   "epss": 0.01445,
+   "epss": 0.09576,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -260,7 +260,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-5777",
@@ -294,7 +294,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-7775",
@@ -307,7 +307,7 @@
    "ransomware": false,
    "published": "2025-08-26",
    "cvss": 9.2,
-   "epss": 0.02071,
+   "epss": 0.24346,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -328,7 +328,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-3055",
@@ -341,7 +341,7 @@
    "ransomware": false,
    "published": "2026-03-30",
    "cvss": 9.3,
-   "epss": 0.04513,
+   "epss": 0.87002,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -362,7 +362,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-8452",
@@ -375,7 +375,7 @@
    "ransomware": false,
    "published": "2026-08-26",
    "cvss": 8.8,
-   "epss": 0.01011,
+   "epss": 0.03579,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -396,7 +396,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-19490",
@@ -409,7 +409,7 @@
    "ransomware": false,
    "published": "2026-09-09",
    "cvss": 9.3,
-   "epss": 0.00953,
+   "epss": 0.33262,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -430,7 +430,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-88772",
@@ -443,7 +443,7 @@
    "ransomware": false,
    "published": "2026-09-27",
    "cvss": 9.5,
-   "epss": 0.01447,
+   "epss": 0.76566,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -464,7 +464,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-88771",
@@ -477,7 +477,7 @@
    "ransomware": false,
    "published": "2026-09-27",
    "cvss": 9.5,
-   "epss": 0.02182,
+   "epss": 0.83043,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -498,7 +498,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-88779",
@@ -511,7 +511,7 @@
    "ransomware": false,
    "published": "2026-10-04",
    "cvss": 8.7,
-   "epss": 0.01199,
+   "epss": 0.11406,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -539,7 +539,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-46805",
@@ -552,7 +552,7 @@
    "ransomware": true,
    "published": "2024-01-10",
    "cvss": 8.2,
-   "epss": 0.81212,
+   "epss": 0.99984,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -573,7 +573,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2024-21887",
@@ -586,7 +586,7 @@
    "ransomware": true,
    "published": "2024-01-10",
    "cvss": 9.1,
-   "epss": 0.90785,
+   "epss": 0.99999,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -607,7 +607,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2024-21893",
@@ -641,7 +641,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-0282",
@@ -654,7 +654,7 @@
    "ransomware": true,
    "published": "2025-01-08",
    "cvss": 9,
-   "epss": 0.91831,
+   "epss": 0.9998,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -668,7 +668,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-22457",
@@ -681,13 +681,13 @@
    "ransomware": true,
    "published": "2025-04-04",
    "cvss": 9,
-   "epss": 0.41019,
+   "epss": 0.99981,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-104935",
@@ -700,13 +700,13 @@
    "ransomware": false,
    "published": "2026-10-13",
    "cvss": 8.6,
-   "epss": 0.24503,
+   "epss": 0.93096,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-118527",
@@ -719,13 +719,13 @@
    "ransomware": false,
    "published": "2026-10-30",
    "cvss": 4.3,
-   "epss": 0.00835,
+   "epss": 0.07772,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-111357",
@@ -738,7 +738,7 @@
    "ransomware": false,
    "published": "2026-10-30",
    "cvss": 7,
-   "epss": 0.00559,
+   "epss": 0.00997,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -752,7 +752,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-36844",
@@ -765,7 +765,7 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": 0.52376,
+   "epss": 0.89958,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -835,7 +835,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-36845",
@@ -848,7 +848,7 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 9.8,
-   "epss": 0.91411,
+   "epss": 0.98672,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -918,7 +918,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-36846",
@@ -931,7 +931,7 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": 0.2005,
+   "epss": 0.93473,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -994,7 +994,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-36847",
@@ -1007,7 +1007,7 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": 0.12749,
+   "epss": 0.83455,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1070,7 +1070,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2023-36851",
@@ -1083,7 +1083,7 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": 0.00889,
+   "epss": 0.0106,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1139,7 +1139,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2025-21590",
@@ -1152,7 +1152,7 @@
    "ransomware": false,
    "published": "2025-03-13",
    "cvss": 4.4,
-   "epss": 0.00468,
+   "epss": 0.01749,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1208,7 +1208,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2024-40766",
@@ -1221,7 +1221,7 @@
    "ransomware": true,
    "published": "2024-09-09",
    "cvss": 9.3,
-   "epss": 0.01846,
+   "epss": 0.2201,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [
@@ -1249,7 +1249,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2024-53704",
@@ -1262,7 +1262,7 @@
    "ransomware": true,
    "published": "2025-02-18",
    "cvss": 8.2,
-   "epss": 0.53403,
+   "epss": 0.95314,
    "condition_feature": "sslvpn_enabled",
    "match_tier": "Needs review",
    "ranges": [
@@ -1290,7 +1290,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   },
   {
    "advisory_id": "CVE-2026-19868",
@@ -1303,7 +1303,7 @@
    "ransomware": false,
    "published": "2026-11-06",
    "cvss": 7.5,
-   "epss": 0.0054,
+   "epss": 0.0804,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [
@@ -1324,7 +1324,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-30T16:56:04Z"
+   "last_checked": "2026-12-01T23:53:35Z"
   }
  ]
 }
