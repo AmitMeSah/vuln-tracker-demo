@@ -1,21 +1,21 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="robots" content="noindex"><title>Multi-vendor vulnerability and upgrade tracker (DEMO)</title>
-<style>:root{--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;
+<style>:root{--font-ui-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--font-ui-serif:Georgia,"Times New Roman",serif;
 --color-fg:#1f1b18;--color-fg-muted:#6b625b;--color-panel:#ffffff;--color-bg:#f6f3ef;--color-border-line:#ddd5cc;
 --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:20px;--cds-pad-md:12px;--cds-pad-lg:18px;
 --cds-font-size-caption:13px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:30px;--cds-font-weight-medium:600;
 --cds-text-secondary:#6b625b;--cds-surface-popover:#fff;--cds-border:#ddd5cc;--cds-shadow-popover:0 2px 8px rgba(0,0,0,.15);--cds-radius:6px}
 @media (prefers-color-scheme:dark){:root{--color-fg:#efe8e1;--color-fg-muted:#b3a89e;--color-panel:#2b2623;--color-bg:#1d1916;--color-border-line:#4a413b;--cds-text-secondary:#b3a89e;--cds-surface-popover:#2b2623;--cds-border:#4a413b}}
-html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-ui-sans)}
 body{padding:24px 16px}
 .dash-select{font:inherit;font-size:13px;color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;padding:4px 8px}
 </style></head><body>
 <style>
-.vd{display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg);max-width:1180px;margin:0 auto}
+.vd{display:grid;gap:var(--cds-gap-lg);font-family:var(--font-ui-sans);color:var(--color-fg);max-width:1180px;margin:0 auto}
 .vd-banner{border:1px solid #F59E0B;background:color-mix(in srgb,#F59E0B 10%,var(--color-panel));border-radius:10px;padding:10px 14px;font-size:var(--cds-font-size-caption)}
 .vd-hero{border:1px solid var(--color-border-line);border-radius:16px;padding:22px 24px;display:grid;gap:14px;background:linear-gradient(135deg,color-mix(in srgb,#DC2626 10%,var(--color-panel)),var(--color-panel) 52%,color-mix(in srgb,#15803D 9%,var(--color-panel)))}
-.vd h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.vd h1{font-family:var(--font-ui-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
 .vd h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
 .vd-take{margin:0;font-size:var(--cds-font-size-body);line-height:1.5}
 .vd-mix{display:flex;gap:3px;height:14px;border-radius:999px;overflow:hidden}
@@ -26,7 +26,7 @@ body{padding:24px 16px}
 .vd-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-top:4px solid var(--kc);border-radius:12px;padding:var(--cds-pad-lg)}
 .vd-k1{--kc:#0D9488}.vd-k2{--kc:#F59E0B}.vd-k3{--kc:#DC2626}.vd-k4{--kc:#E11D48}.vd-k5{--kc:#15803D}.vd-k6{--kc:#7C3AED}
 .vd-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
-.vd-num{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1;margin:var(--cds-gap-xs) 0}
+.vd-num{font-family:var(--font-ui-serif);font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1;margin:var(--cds-gap-xs) 0}
 .vd-hint{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
 .vd-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-lg)}
 .vd-panel{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:12px;padding:var(--cds-pad-lg)}
@@ -77,7 +77,7 @@ body{padding:24px 16px}
 @media print{.vd-controls,.vd-switch{display:none}}
 </style>
 <div class='vd'>
-<div class='vd-banner' id='demo-banner'><b>DEMO.</b> Hostnames, sites and installed versions are made up. Advisories are real public data: CISA's Known Exploited Vulnerabilities catalog and the CVE records. Upgrade steps follow vendor documentation; times are illustrative estimates. A learning prototype, not for operational decisions: always check the vendor's own advisory.</div>
+<div class='vd-banner' id='demo-banner'><b>DEMO.</b> Hostnames, sites and installed versions are made up. Advisories are real public data: CISA's Known Exploited Vulnerabilities catalog and the CVE records. Upgrade steps follow vendor documentation; times are illustrative estimates. A learning prototype, not for operational decisions: always check the vendor's own advisory. Independent personal learning project, not affiliated with or endorsed by any employer or vendor; product names belong to their owners.</div>
 <div class='vd-hero'>
 <h1 id='title'>Multi-vendor vulnerability and upgrade tracker</h1>
 <p class='vd-take' id='takeaway'><b data-draw='num' data-source='kpis' data-field='p1' data-row='0'>—</b> priority-1 findings need action first. <b data-draw='num' data-source='kpis' data-field='affected' data-row='0'>—</b> of <b data-draw='num' data-source='kpis' data-field='devices' data-row='0'>—</b> devices have at least one finding, and <b data-draw='num' data-source='kpis' data-field='kev_exposed' data-row='0'>—</b> pair a known-exploited (KEV) flaw with an exposed feature. Clearing everything is roughly <b data-draw='num' data-source='kpis' data-field='est_hours' data-row='0'>—</b> engineer-hours of upgrade work and <b data-draw='num' data-source='kpis' data-field='reboots' data-row='0'>—</b> reboots (illustrative).</p>
@@ -197,7 +197,7 @@ body{padding:24px 16px}
 </div>
 </section>
 </div>
-<p class='vd-foot'>Advisories last checked <span data-draw='asof' data-source='coverage' data-field='last_checked' data-row='0'>—</span>. Advisory data: CISA KEV catalog version <span id='kevv'>—</span>. Devices and remediation history are made up.</p>
+<p class='vd-foot'>Advisories last checked <span data-draw='asof' data-source='coverage' data-field='last_checked' data-row='0'>—</span>. Sources: CISA Known Exploited Vulnerabilities catalog (version <span id='kevv'>—</span>), CVE Program records, and FIRST's Exploit Prediction Scoring System (EPSS). CVSS is owned by FIRST and used by permission; each score's vector is shown in the finding details. CVE® is a registered trademark of The MITRE Corporation. CVE records are copyright © 1999–2026 The MITRE Corporation and used under the <a class='vd-link' href='https://www.cve.org/Legal/TermsOfUse' target='_blank' rel='noopener noreferrer'>CVE Terms of Use</a>. Devices and remediation history are made up.</p>
 </div>
 
 <script>// https://d3js.org v7.9.2 Copyright 2010-2026 Mike Bostock
@@ -327,7 +327,7 @@ dash.calc('findings', {
         out.push({
           device_id: dev.device_id, vendor: dev.vendor, site: dev.site, os_version: dev.os_version,
           internet_facing: net ? 'Yes' : 'No', advisory_id: adv.advisory_id, title: adv.title,
-          cvss, epss, kev: kev ? 'Yes' : 'No', exposure, confidence, score, priority,
+          cvss, cvss_vector: adv.cvss_vector || '', epss, kev: kev ? 'Yes' : 'No', exposure, confidence, score, priority,
           fixed_version: fx, action, workaround: adv.required_action,
           why, cve: adv.cve, source_type: adv.source_type, matched_range: matched,
           published: adv.published, age_days: ageD, sla_days: slaD, sla_state: ageD > slaD ? 'Past SLA' : 'Within SLA',
@@ -564,6 +564,7 @@ function detailEl(r) {
   });
   d.appendChild(facts);
   d.appendChild(fact('Why this priority', r.why));
+  d.appendChild(fact('CVSS score and vector', r.cvss === null || r.cvss === undefined ? 'No CVSS score in the CVE record.' : Number(r.cvss).toFixed(1) + ' · ' + (r.cvss_vector || 'vector not published in the record')));
   d.appendChild(fact('Advisory', r.title + ' (' + r.cve + ')'));
   d.appendChild(fact('Evidence', 'Version ' + r.os_version + ' is inside the affected range ' + r.matched_range + '. Source: ' + r.source_type + '. Added to the KEV catalog ' + r.published + '.'));
   d.appendChild(fact('Route', r.route));
@@ -638,7 +639,7 @@ document.getElementById('f-csv').addEventListener('click', () => {
     const g = dash.data('findings');
     if (g.status !== 'ok') return;
     const rows = filtered(g.data);
-    const cols = ['priority', 'device_id', 'site', 'advisory_id', 'os_version', 'fixed_version', 'exposure', 'kev', 'epss', 'cvss', 'confidence', 'route', 'reboots', 'est_min', 'action'];
+    const cols = ['priority', 'device_id', 'site', 'advisory_id', 'os_version', 'fixed_version', 'exposure', 'kev', 'epss', 'cvss', 'cvss_vector', 'confidence', 'route', 'reboots', 'est_min', 'action'];
     const q = String.fromCharCode(34);
     const esc = (v) => { let s = String(v); if ('=+-@'.indexOf(s.charAt(0)) >= 0) s = String.fromCharCode(39) + s; return q + s.split(q).join(q + q) + q; };
     const csv = [cols.join(',')].concat(rows.map((r) => cols.map((c) => esc(r[c])).join(','))).join(String.fromCharCode(10));
@@ -837,6 +838,7 @@ dash.draw('findingsBody', (tb) => {
         td.appendChild(detailEl(r));
       } else {
         td.textContent = c === 'epss' ? (r.epss === null ? 'n/a' : f2(r.epss)) : c === 'cvss' ? (r.cvss === null ? 'n/a' : f1(r.cvss)) : r[c];
+        if (c === 'cvss' && r.cvss_vector) td.title = r.cvss_vector;
       }
       tr.appendChild(td);
     });
