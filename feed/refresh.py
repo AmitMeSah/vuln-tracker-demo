@@ -109,14 +109,14 @@ def parse(vendor, affected):
     return out
 
 def cvss(rec):
-    best = None
+    """Return (score, vector) from the same metric block, first one found."""
     conts = [rec["containers"]["cna"]] + rec["containers"].get("adp", [])
     for c in conts:
         for m in c.get("metrics", []):
             for k in ("cvssV3_1", "cvssV3_0", "cvssV4_0"):
                 if k in m and "baseScore" in m[k]:
-                    best = best if best is not None else m[k]["baseScore"]
-    return best
+                    return m[k]["baseScore"], m[k].get("vectorString")
+    return None, None
 
 def main():
     kev = None
@@ -131,11 +131,11 @@ def main():
         c = canon(v)
         if not c or v["dateAdded"] < SINCE: continue
         cid = v["cveID"]; y = cid.split("-")[1]; n = int(cid.split("-")[2])
-        ranges, score, note = [], None, ""
+        ranges, score, vector, note = [], None, None, ""
         try:
             rec = get(CVE_URL.format(y=y, d=n // 1000, cid=cid))
             ranges = parse(c[0], rec["containers"]["cna"].get("affected", []))
-            score = cvss(rec)
+            score, vector = cvss(rec)
         except Exception as e:
             note = "CVE record not readable: %s" % e
         if not ranges and not note:
@@ -145,7 +145,7 @@ def main():
             "advisory_id": cid, "cve": cid, "vendor": c[0], "product": c[1],
             "title": v["vulnerabilityName"], "required_action": v["requiredAction"],
             "kev": True, "ransomware": v.get("knownRansomwareCampaignUse") == "Known",
-            "published": v["dateAdded"], "cvss": score, "epss": None,
+            "published": v["dateAdded"], "cvss": score, "cvss_vector": vector, "epss": None,
             "condition_feature": CURATED_FEATURE.get(cid, ""),
             "match_tier": "Needs review" if (not ranges or "Needs review" in tiers) else "Auto-matched",
             "ranges": ranges, "note": note,
