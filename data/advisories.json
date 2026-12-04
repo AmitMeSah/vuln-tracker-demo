@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T03:40:11Z",
- "kev_version": "2026.11.25",
+ "generated_at": "2026-12-04T18:29:39Z",
+ "kev_version": "2026.12.03",
  "advisories": [
   {
    "advisory_id": "CVE-2026-7473",
@@ -13,7 +13,8 @@
    "ransomware": false,
    "published": "2026-06-09",
    "cvss": 5.8,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+   "epss": 0.01108,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -69,8 +70,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-3519",
@@ -83,7 +83,8 @@
    "ransomware": true,
    "published": "2023-07-19",
    "cvss": 9.8,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "epss": 0.99749,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -104,8 +105,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-4966",
@@ -118,7 +118,8 @@
    "ransomware": true,
    "published": "2023-10-18",
    "cvss": 9.4,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+   "epss": 0.99999,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -146,8 +147,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-6549",
@@ -160,7 +160,8 @@
    "ransomware": false,
    "published": "2024-01-17",
    "cvss": 8.2,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+   "epss": 0.57633,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -188,8 +189,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-6548",
@@ -202,7 +202,8 @@
    "ransomware": false,
    "published": "2024-01-17",
    "cvss": 5.5,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+   "epss": 0.03191,
    "condition_feature": "admin_portal_exposed",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -230,8 +231,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-6543",
@@ -244,7 +244,8 @@
    "ransomware": false,
    "published": "2025-06-30",
    "cvss": 9.2,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.09576,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -265,8 +266,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-5777",
@@ -279,7 +279,8 @@
    "ransomware": true,
    "published": "2025-07-10",
    "cvss": 9.3,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.99922,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -300,8 +301,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-7775",
@@ -314,7 +314,8 @@
    "ransomware": false,
    "published": "2025-08-26",
    "cvss": 9.2,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.24346,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -335,8 +336,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-3055",
@@ -349,7 +349,8 @@
    "ransomware": false,
    "published": "2026-03-30",
    "cvss": 9.3,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.87002,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -370,8 +371,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-8452",
@@ -379,12 +379,13 @@
    "vendor": "Citrix",
    "product": "NetScaler ADC",
    "title": "Citrix NetScaler ADC and NetScaler Gateway Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-08-26",
    "cvss": 8.8,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.03579,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -405,8 +406,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-19490",
@@ -414,12 +414,13 @@
    "vendor": "Citrix",
    "product": "NetScaler ADC",
    "title": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-09-09",
    "cvss": 9.3,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+   "epss": 0.74238,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -440,8 +441,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-88772",
@@ -449,12 +449,13 @@
    "vendor": "Citrix",
    "product": "NetScaler ADC",
    "title": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-09-27",
    "cvss": 9.5,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+   "epss": 0.76566,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -475,8 +476,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-88771",
@@ -484,12 +484,13 @@
    "vendor": "Citrix",
    "product": "NetScaler ADC",
    "title": "Citrix NetScaler Improper Input Validation Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-09-27",
    "cvss": 9.5,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+   "epss": 0.83043,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -510,8 +511,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-88779",
@@ -519,12 +519,13 @@
    "vendor": "Citrix",
    "product": "NetScaler ADC",
    "title": "Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-10-04",
    "cvss": 8.7,
-   "epss": null,
+   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+   "epss": 0.11406,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -552,8 +553,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-46805",
@@ -566,7 +566,8 @@
    "ransomware": true,
    "published": "2024-01-10",
    "cvss": 8.2,
-   "epss": null,
+   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+   "epss": 0.99984,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -587,8 +588,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2024-21887",
@@ -601,7 +601,8 @@
    "ransomware": true,
    "published": "2024-01-10",
    "cvss": 9.1,
-   "epss": null,
+   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+   "epss": 0.99999,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -622,8 +623,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2024-21893",
@@ -636,7 +636,8 @@
    "ransomware": true,
    "published": "2024-01-31",
    "cvss": 8.2,
-   "epss": null,
+   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+   "epss": 0.99999,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -657,8 +658,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-0282",
@@ -671,7 +671,8 @@
    "ransomware": true,
    "published": "2025-01-08",
    "cvss": 9,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "epss": 0.9998,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -685,8 +686,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-22457",
@@ -699,14 +699,14 @@
    "ransomware": true,
    "published": "2025-04-04",
    "cvss": 9,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "epss": 0.99981,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-104935",
@@ -714,19 +714,19 @@
    "vendor": "Ivanti",
    "product": "Connect Secure",
    "title": "Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-10-13",
    "cvss": 8.6,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+   "epss": 0.93096,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-118527",
@@ -734,19 +734,19 @@
    "vendor": "Ivanti",
    "product": "Connect Secure",
    "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-10-30",
    "cvss": 4.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+   "epss": 0.07772,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-111357",
@@ -754,12 +754,13 @@
    "vendor": "Ivanti",
    "product": "Connect Secure",
    "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-10-30",
    "cvss": 7,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "epss": 0.00997,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -773,8 +774,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-36844",
@@ -787,7 +787,8 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "epss": 0.89958,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -857,8 +858,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-36845",
@@ -871,7 +871,8 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 9.8,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "epss": 0.98672,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -941,8 +942,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-36846",
@@ -955,7 +955,8 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "epss": 0.93473,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1018,8 +1019,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-36847",
@@ -1032,7 +1032,8 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "epss": 0.83455,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1095,8 +1096,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2023-36851",
@@ -1109,7 +1109,8 @@
    "ransomware": false,
    "published": "2023-11-13",
    "cvss": 5.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "epss": 0.0106,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1165,8 +1166,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2025-21590",
@@ -1179,7 +1179,8 @@
    "ransomware": false,
    "published": "2025-03-13",
    "cvss": 4.4,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+   "epss": 0.01749,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -1235,8 +1236,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2024-40766",
@@ -1249,7 +1249,8 @@
    "ransomware": true,
    "published": "2024-09-09",
    "cvss": 9.3,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+   "epss": 0.2201,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [
@@ -1277,8 +1278,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2024-53704",
@@ -1291,7 +1291,8 @@
    "ransomware": true,
    "published": "2025-02-18",
    "cvss": 8.2,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+   "epss": 0.95314,
    "condition_feature": "sslvpn_enabled",
    "match_tier": "Needs review",
    "ranges": [
@@ -1319,8 +1320,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+   "last_checked": "2026-12-04T18:29:39Z"
   },
   {
    "advisory_id": "CVE-2026-19868",
@@ -1328,12 +1328,13 @@
    "vendor": "SonicWall",
    "product": "SonicOS",
    "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
    "kev": true,
    "ransomware": false,
    "published": "2026-11-06",
    "cvss": 7.5,
-   "epss": null,
+   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+   "epss": 0.0804,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [
@@ -1354,8 +1355,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-11-26T03:40:11Z",
-   "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N"
+   "last_checked": "2026-12-04T18:29:39Z"
   }
  ]
 }
