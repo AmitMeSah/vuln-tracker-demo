@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T20:54:29Z",
- "kev_version": "2026.12.09",
+ "generated_at": "2026-12-11T21:58:44Z",
+ "kev_version": "2026.12.10",
  "advisories": [
   {
    "advisory_id": "CVE-2026-7473",
@@ -70,7 +70,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-3519",
@@ -84,7 +84,7 @@
    "published": "2023-07-19",
    "cvss": 9.8,
    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "epss": 0.99749,
+   "epss": 0.99578,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -105,7 +105,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-4966",
@@ -147,7 +147,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-6549",
@@ -161,7 +161,7 @@
    "published": "2024-01-17",
    "cvss": 8.2,
    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
-   "epss": 0.57633,
+   "epss": 0.52042,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -189,7 +189,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-6548",
@@ -203,7 +203,7 @@
    "published": "2024-01-17",
    "cvss": 5.5,
    "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
-   "epss": 0.03191,
+   "epss": 0.02998,
    "condition_feature": "admin_portal_exposed",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -231,7 +231,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-6543",
@@ -266,7 +266,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-5777",
@@ -280,7 +280,7 @@
    "published": "2025-07-10",
    "cvss": 9.3,
    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
-   "epss": 0.99922,
+   "epss": 0.9983,
    "condition_feature": "gateway_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -301,7 +301,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-7775",
@@ -336,7 +336,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-3055",
@@ -371,7 +371,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-8452",
@@ -406,7 +406,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-19490",
@@ -441,7 +441,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-88772",
@@ -476,7 +476,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-88771",
@@ -490,7 +490,7 @@
    "published": "2026-09-27",
    "cvss": 9.5,
    "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-   "epss": 0.83116,
+   "epss": 0.81846,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -511,7 +511,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-88779",
@@ -553,7 +553,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-46805",
@@ -567,7 +567,7 @@
    "published": "2024-01-10",
    "cvss": 8.2,
    "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-   "epss": 0.99984,
+   "epss": 0.99991,
    "condition_feature": "",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -588,7 +588,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2024-21887",
@@ -623,7 +623,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2024-21893",
@@ -658,7 +658,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-0282",
@@ -686,7 +686,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-22457",
@@ -706,7 +706,7 @@
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-104935",
@@ -726,7 +726,7 @@
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-118527",
@@ -746,7 +746,7 @@
    "ranges": [],
    "note": "The record lists no affected range this tool can read",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-111357",
@@ -774,7 +774,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-36844",
@@ -788,7 +788,7 @@
    "published": "2023-11-13",
    "cvss": 5.3,
    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-   "epss": 0.89958,
+   "epss": 0.88958,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -858,7 +858,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-36845",
@@ -872,7 +872,7 @@
    "published": "2023-11-13",
    "cvss": 9.8,
    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "epss": 0.98672,
+   "epss": 0.97902,
    "condition_feature": "jweb_enabled",
    "match_tier": "Auto-matched",
    "ranges": [
@@ -942,7 +942,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-36846",
@@ -1019,7 +1019,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-36847",
@@ -1096,7 +1096,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2023-36851",
@@ -1166,7 +1166,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2025-21590",
@@ -1236,7 +1236,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2024-40766",
@@ -1250,7 +1250,7 @@
    "published": "2024-09-09",
    "cvss": 9.3,
    "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-   "epss": 0.2201,
+   "epss": 0.18379,
    "condition_feature": "",
    "match_tier": "Needs review",
    "ranges": [
@@ -1278,7 +1278,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2024-53704",
@@ -1320,7 +1320,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   },
   {
    "advisory_id": "CVE-2026-19868",
@@ -1355,7 +1355,7 @@
    ],
    "note": "",
    "source_type": "CISA KEV and CVE record",
-   "last_checked": "2026-12-10T20:54:29Z"
+   "last_checked": "2026-12-11T21:58:44Z"
   }
  ]
 }
